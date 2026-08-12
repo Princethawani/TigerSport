@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Dashboard — Tiger Sport</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="logowhite.png">
+<link rel="apple-touch-icon" href="logowhite.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><img class="logo-img" src="logowhite.png" alt="Tiger Sport"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="news.html">News &amp; Events</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="book.html">Book</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="index.html" class="btn btn-ghost" style="padding:8px 16px; font-size:12px;">Exit Admin</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="crumb">Internal <span class="sep">/</span> <span class="here">Staff Dashboard</span></div>
+    <span class="eyebrow kicker">Concept Only — No Real Data</span>
+    <h1>Manage<br>Tiger Sport</h1>
+    <p>Bookings, memberships and enquiries for the concept demo, all persisted in your browser. Replace the storage layer with a real backend when going live.</p>
+  </div>
+</header>
+
+<!-- login -->
+<section id="admin-login">
+  <div class="wrap" style="max-width:440px;">
+    <div class="side-card center" style="text-align:center;">
+      <span class="eyebrow">Staff Sign-In</span>
+      <h3 style="font-size:22px; margin:12px 0;">Enter the demo password</h3>
+      <div class="field" style="margin-top:18px;">
+        <input type="password" id="admin-pass" placeholder="Demo password">
+      </div>
+      <button class="btn btn-primary" id="admin-login-btn" style="width:100%; justify-content:center;">Sign In</button>
+      <p class="price-note" style="margin-top:14px;">Demo password: <b style="color:var(--red)">tiger-admin</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- dashboard -->
+<section id="admin-panel" class="hidden">
+  <div class="wrap">
+    <div class="admin-tabs">
+      <button class="atab active" data-view="bookings">Bookings</button>
+      <button class="atab" data-view="members">Memberships</button>
+      <button class="atab" data-view="queries">Enquiries</button>
+    </div>
+
+    <div id="view-bookings" class="admin-view">
+      <div class="table-wrap">
+        <table class="rates">
+          <thead><tr><th>Ref</th><th>Facility</th><th>Date</th><th>Slot</th><th>Name</th><th>Phone</th><th>Cost</th><th>Status</th><th></th></tr></thead>
+          <tbody id="bookings-tbody"></tbody>
+        </table>
+      </div>
+      <p class="price-note">Empty state = no bookings yet. Make a booking on the <a href="book.html" style="color:var(--red); font-weight:700;">Online Booking</a> page.</p>
+    </div>
+
+    <div id="view-members" class="admin-view hidden">
+      <div class="table-wrap">
+        <table class="rates">
+          <thead><tr><th>Name</th><th>Tier</th><th>Plan</th><th>Cost</th><th>Expiry</th><th>Status</th><th></th></tr></thead>
+          <tbody id="members-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="view-queries" class="admin-view hidden">
+      <div class="table-wrap">
+        <table class="rates">
+          <thead><tr><th>Date</th><th>Name</th><th>Facility</th><th>Message</th><th>Status</th><th></th></tr></thead>
+          <tbody id="queries-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="logowhite.png" alt="Tiger Sport"></div>
+        <p style="max-width:260px;">Embrace vitality, wellness, and community — all under one roof. Open daily with a variety of facilities and activities for everyone.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Quick Links</h5>
+        <a href="index.html">Home</a>
+        <a href="book.html">Book Now</a>
+        <a href="news.html">News &amp; Events</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <p>A3, Behind Bishop Mackenzie</p>
+        <p>0981 150 000</p>
+        <p>tigersportsmw@gmail.com</p>
+      </div>
+      <div class="foot-col">
+        <h5>Proposal By</h5>
+        <p>Arise Hosting Limited — Web Rebuild &amp; Social Management</p>
+        <span class="note-pill">MOCKUP — NOT LIVE</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Tiger Sport. Concept prepared for internal review.</span>
+      <span>Internal admin prototype — not for production.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/265991682966?text=Hi%20Tiger%20Sport%2C%20I%27d%20like%20to%20book%20a%20slot." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="wa-lbl">Book on WhatsApp</span>
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M16.001 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.6 4.46 1.72 6.4L3.2 28.8l6.54-1.7a12.72 12.72 0 0 0 6.26 1.66c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.34-6.63-3.75-9.05a12.72 12.72 0 0 0-9.05-3.71Zm0 2.28c2.8 0 5.43 1.09 7.41 3.07a10.45 10.45 0 0 1 3.07 7.44c0 5.8-4.72 10.52-10.53 10.52-1.96 0-3.86-.53-5.52-1.54l-.4-.24-3.86 1 1.03-3.77-.26-.41a10.45 10.45 0 0 1-1.6-5.57c0-5.8 4.72-10.52 10.52-10.52Zm-5.36 6.18c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.75.24 1.44.21 1.98.13.6-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37-.31-.16-1.85-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.32-.81 1.02-.99 1.23-.18.21-.37.24-.68.08-.31-.16-1.31-.48-2.49-1.54-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.63.14-.14.31-.37.47-.55.16-.18.21-.32.31-.53.1-.21.05-.4-.03-.55-.08-.16-.7-1.7-.97-2.33-.25-.62-.51-.54-.71-.55h-.6Z"/></svg>
+</a>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

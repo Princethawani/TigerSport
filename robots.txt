@@ -1,0 +1,6 @@
+# Tiger Sport — robots.txt (concept)
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: /sitemap.xml
